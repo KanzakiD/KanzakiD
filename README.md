@@ -22,11 +22,11 @@
 [site]: https://img.shields.io/badge/Site-%E7%A5%9E%E5%B4%8E's%20Menu-87CF3E?style=for-the-badge&logo=visual-studio-code&logoColor=white
 [sitelink]: https://kanzaki.cn
 
-<!-- stats -->
-[stats]: https://github-readme-stats.vercel.app/api?username=kanzakid&theme=dracula&show_icons=true&locale=cn
+<!-- stats（由 GitHub Actions 每日生成静态 SVG，见 .github/workflows/grs.yml） -->
+[stats]: ./profile/stats.svg
 
 <!-- languages -->
-[langs]: https://github-readme-stats.vercel.app/api/top-langs/?username=kanzakid&theme=dracula&layout=compact&exclude_repo=nonebot-plugin-ai-topia&locale=cn
+[langs]: ./profile/top-langs.svg
 
 <!-- Skills Section -->
 <h3 align="center">
