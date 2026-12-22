@@ -23,7 +23,7 @@
 [sitelink]: https://kanzaki.cn
 
 <!-- stats -->
-[stats]: https://github-readme-stats.vercel.app/api?username=kanzakid&theme=dracula&show_icons=true&locale=cn&include_all_commits=true
+[stats]: https://github-readme-stats.vercel.app/api?username=kanzakid&theme=dracula&show_icons=true&locale=cn
 
 <!-- languages -->
 [langs]: https://github-readme-stats.vercel.app/api/top-langs/?username=kanzakid&theme=dracula&layout=compact&exclude_repo=nonebot-plugin-ai-topia&locale=cn
